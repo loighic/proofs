@@ -18,7 +18,7 @@ Finally, if you need to use the negation intro or elim rules, then, when choosin
 
 ---
 
-~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="20"}
+~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="15"}
 1 R <-> P, ~P :|-: ~R
 2 ~P -> (R <-> S) :|-: (S & ~P) -> R
 3 T v ~W :|-: ~(~T & W)
