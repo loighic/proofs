@@ -25,7 +25,7 @@ There is no feedback, either at the end of each line or when the proof is comple
 
 ## main problems
 
-~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="20"}
+~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="15"}
 3 R <-> P, ~P :|-: ~R
 4 R -> S, ~(S & T) :|-: ~(R & T)
 5 M v N, M -> (N & R) :|-: N
@@ -34,7 +34,7 @@ There is no feedback, either at the end of each line or when the proof is comple
 
 For 6, think about which rules you need to use. Don't just automatically go to negation intro or negation elim.
 
-~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="20"}
+~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="15"}
 6 P <-> (~R -> T), R v T :|-: P 
 7 ~(M & ~T) :|-: M -> T
 ~~~
