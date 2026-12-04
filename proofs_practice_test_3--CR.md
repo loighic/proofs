@@ -14,7 +14,7 @@ These are optional, and you can work on them with others.
 
 There is no feedback at the end of each line. They cannot, however, be submitted until they are correct. There won't be any problems set up like these on the test, but it will be helpful to do these as practice. 
 
-These do not count toward your grade.
+These do not count toward your grade. :)
 
 ---
 
